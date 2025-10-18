@@ -1,0 +1,333 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\emailreply.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\emailreply.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\add_new_template.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\add_new_template.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|c:\\users\\pooja gaud\\source\\repos\\newletterproject\\newletterproject\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\emailreply.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\emailreply.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\replyemail.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\replyemail.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\campaignlisttrack.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\campaignlisttrack.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\replyemail.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\replyemail.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\prepare_campaign.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\prepare_campaign.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\newletterproject\\prepare_campaign.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3B6DB95D-41F8-4FB0-B890-20FBD0E0494B}|NewletterProject\\NewletterProject.csproj|solutionrelative:newletterproject\\prepare_campaign.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Default.aspx",
+              "RelativeDocumentMoniker": "NewletterProject\\Default.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Default.aspx",
+              "RelativeToolTip": "NewletterProject\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-02-18T18:45:02.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "NewletterProject\\WebForm1.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\WebForm1.aspx",
+              "RelativeToolTip": "NewletterProject\\WebForm1.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-02-09T17:57:42.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "NewletterProject\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Default.aspx.cs",
+              "RelativeToolTip": "NewletterProject\\Default.aspx.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAADwvzsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T18:50:55.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Web.config",
+              "RelativeDocumentMoniker": "NewletterProject\\Web.config",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Web.config",
+              "RelativeToolTip": "NewletterProject\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-16T19:02:42.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmailReply.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\EmailReply.aspx.cs",
+              "RelativeDocumentMoniker": "NewletterProject\\EmailReply.aspx.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\EmailReply.aspx.cs",
+              "RelativeToolTip": "NewletterProject\\EmailReply.aspx.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAADwvzsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-20T18:10:29.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Global.asax.cs",
+              "RelativeDocumentMoniker": "NewletterProject\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Global.asax.cs",
+              "RelativeToolTip": "NewletterProject\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T10:07:00.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Add_New_Template.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Add_New_Template.aspx",
+              "RelativeDocumentMoniker": "NewletterProject\\Add_New_Template.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Add_New_Template.aspx",
+              "RelativeToolTip": "NewletterProject\\Add_New_Template.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-17T10:21:36.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmailReply.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\EmailReply.aspx",
+              "RelativeDocumentMoniker": "NewletterProject\\EmailReply.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\EmailReply.aspx",
+              "RelativeToolTip": "NewletterProject\\EmailReply.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-02-20T18:09:16.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "NewletterProject\\Dashboard.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Dashboard.aspx",
+              "RelativeToolTip": "NewletterProject\\Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-02-18T18:43:30.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Default.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Default.aspx.designer.cs",
+              "RelativeDocumentMoniker": "NewletterProject\\Default.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Default.aspx.designer.cs",
+              "RelativeToolTip": "NewletterProject\\Default.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T19:03:41.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "NewletterProject\\Dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Dashboard.aspx.cs",
+              "RelativeToolTip": "NewletterProject\\Dashboard.aspx.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAADwvywAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T18:44:13.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReplyEmail.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\ReplyEmail.aspx.cs",
+              "RelativeDocumentMoniker": "NewletterProject\\ReplyEmail.aspx.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\ReplyEmail.aspx.cs",
+              "RelativeToolTip": "NewletterProject\\ReplyEmail.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-20T19:00:53.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CampaignListTrack.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\CampaignListTrack.aspx",
+              "RelativeDocumentMoniker": "NewletterProject\\CampaignListTrack.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\CampaignListTrack.aspx",
+              "RelativeToolTip": "NewletterProject\\CampaignListTrack.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-17T13:55:23.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReplyEmail.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\ReplyEmail.aspx",
+              "RelativeDocumentMoniker": "NewletterProject\\ReplyEmail.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\ReplyEmail.aspx",
+              "RelativeToolTip": "NewletterProject\\ReplyEmail.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-02-18T18:26:45.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Prepare_Campaign.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Prepare_Campaign.aspx.cs",
+              "RelativeDocumentMoniker": "NewletterProject\\Prepare_Campaign.aspx.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Prepare_Campaign.aspx.cs",
+              "RelativeToolTip": "NewletterProject\\Prepare_Campaign.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-13T17:32:36.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Prepare_Campaign.aspx",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Prepare_Campaign.aspx",
+              "RelativeDocumentMoniker": "NewletterProject\\Prepare_Campaign.aspx",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\Prepare_Campaign.aspx",
+              "RelativeToolTip": "NewletterProject\\Prepare_Campaign.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-02-13T17:01:04.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WebForm1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\WebForm1.aspx.cs",
+              "RelativeDocumentMoniker": "NewletterProject\\WebForm1.aspx.cs",
+              "ToolTip": "C:\\Users\\POOJA GAUD\\source\\repos\\NewletterProject\\NewletterProject\\WebForm1.aspx.cs",
+              "RelativeToolTip": "NewletterProject\\WebForm1.aspx.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAuwCIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-08T16:45:03.316Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
